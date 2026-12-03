@@ -25,15 +25,23 @@ A multi-page static website for a Shopify design and development agency, built o
 
 ## Before going live: replace the placeholders
 
-- **Contact details:** `hello@empiretech.com`, `+1 (555) 012-3456` and the address line (in every page footer, `contact.html` and the FAQ card)
-- **Form recipient:** `$to` and `$fromEmail` in `contact.php` and `subs.php`
-- **Social links:** the `href="#"` links in the footer and on the team cards
+- Contact details are live: `info@deempiretech.com` and Instagram `@theempiretechnology`. Forms send to that address via `contact.php` / `subs.php`.
 - **Content:** team members, client logos, testimonials, case studies, stats and prices are examples. Replace them with your real ones.
 - **Images:** swap the SVGs in `assets/img/` for real screenshots and photos (keep the file names or update the `src`).
 
 ## Forms
 
 The quote and newsletter forms post to `contact.php` / `subs.php` through AJAX, so the site needs a host with PHP and `mail()` enabled (most cPanel hosts). On static-only hosts such as GitHub Pages or Netlify, point the forms at a form service like Formspree instead.
+
+## Deploying to Hostinger (deempiretech.com)
+
+1. In hPanel, open **Websites → deempiretech.com → File Manager** and go into `public_html`. Delete the default `default.php` / `index.php` if present.
+2. Upload `deempiretech-site.zip` and choose **Extract** so that `index.html` sits directly inside `public_html`.
+3. Under **Emails**, create the mailbox `info@deempiretech.com` so form emails have somewhere to land.
+4. Under **Security → SSL**, make sure SSL is active. `.htaccess` redirects everything to `https://deempiretech.com`.
+5. Test the contact form, then submit `https://deempiretech.com/sitemap.xml` in Google Search Console.
+
+To rebuild the zip after changes: `git archive -o deempiretech-site.zip HEAD -- . ':!README.md'`
 
 ## Local preview
 

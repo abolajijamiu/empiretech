@@ -29,11 +29,11 @@ if (preg_match('/[\r\n]/', $email)) {
 }
 
 // Email settings
-$to = 'hello@empiretech.com';
+$to = 'info@deempiretech.com';
 $subject = 'Subscription Request From EmpireTech';
 
 // Use a valid email address from your own domain
-$fromEmail = 'no-reply@empiretech.com';
+$fromEmail = 'info@deempiretech.com';
 
 // Prepare email message
 $message = '

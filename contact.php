@@ -33,11 +33,11 @@ if (preg_match('/[\r\n]/', $email)) {
 }
 
 // Email settings
-$to = 'hello@empiretech.com';
+$to = 'info@deempiretech.com';
 $subject = 'Get a Quote Request From EmpireTech';
 
 // Use an email address from your own domain
-$fromEmail = 'no-reply@empiretech.com';
+$fromEmail = 'info@deempiretech.com';
 
 // Escape user input before inserting it into HTML
 $escape = function ($value) {
