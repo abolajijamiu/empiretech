@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core Web Vitals on Shopify | EmpireTech Blog</title>
+  <meta name="description" content="A practical guide to improving LCP, INP and CLS on your Shopify store.">
+  <meta property="og:title" content="Core Web Vitals on Shopify | EmpireTech Blog">
+  <meta property="og:description" content="A practical guide to improving LCP, INP and CLS on your Shopify store.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta name="theme-color" content="#0f1821">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/empire.css">
+</head>
+<body>
+<!-- preloader -->
+<div class="preloader"><div><div class="spinner spinner-3"></div></div></div>
+<header>
+  <div class="container">
+    <div class="quote-topline">
+      <a href="index.html" class="brand-logo" aria-label="EmpireTech home">Empire<span>Tech</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btnn">Let’s talk ↗</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="mobileMenu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-label="Mobile menu">
+  <div class="mobile-menu-top">
+    <a href="index.html" class="brand-logo" aria-label="EmpireTech home">Empire<span>Tech</span></a>
+    <button class="nav-toggle mobile-menu-close" type="button" aria-label="Close menu" style="display:inline-flex"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <a href="contact.html" class="btnn">Get a free quote ↗</a>
+</div>
+<section class="page-hero" data-watermark="INSIGHTS">
+  <div class="container">
+    <span class="hcp-badge">Performance</span>
+    <h1>A practical guide to <span>Core Web Vitals</span> on Shopify</h1>
+    <div class="article-meta mb-4"><span><i class="fa-regular fa-user"></i> Jordan Okafor</span><span><i class="fa-regular fa-calendar"></i> Oct 09, 2026</span><span><i class="fa-regular fa-clock"></i> 8 min read</span></div>
+    <div class="breadcrumb-trail"><a href="index.html">Home</a><span>/</span><a href="blog.html">Blog</a><span>/</span><span>Article</span></div>
+  </div>
+</section>
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <img src="assets/img/blog-4.svg" alt="Core Web Vitals gauge" class="img-round mb-5">
+        <div class="article-body">
+          <p>Speed is a conversion feature. Across the Shopify stores we audit, every extra second of mobile load time costs roughly 7–10% of conversions. Google’s Core Web Vitals give you three numbers to track, and Shopify gives you more control over them than most merchants realise.</p>
+          <h2>The three metrics that matter</h2>
+          <ul>
+            <li><strong>Largest Contentful Paint (LCP):</strong> how quickly the main content appears. Aim for under 2.5 seconds.</li>
+            <li><strong>Interaction to Next Paint (INP):</strong> how fast the page responds to taps and clicks. Aim for under 200 ms.</li>
+            <li><strong>Cumulative Layout Shift (CLS):</strong> how much the layout jumps around while loading. Aim for under 0.1.</li>
+          </ul>
+          <h2>1. Fix your hero image first</h2>
+          <p>On most Shopify homepages and product pages, the LCP element is the hero image. Use Shopify’s <code>image_url</code> filter with explicit widths, serve responsive <code>srcset</code> sizes, and never lazy-load the first image on the page. Add <code>fetchpriority="high"</code> to it instead.</p>
+          <blockquote>Quick win: we cut LCP by 1.1 seconds on a fashion store simply by removing <code>loading="lazy"</code> from the hero banner.</blockquote>
+          <h2>2. Audit your apps ruthlessly</h2>
+          <p>Every app that injects JavaScript into your storefront competes for the main thread. Remove apps you no longer use, and check that their leftover snippets are gone from <code>theme.liquid</code>. Where possible, swap heavy apps for native features like Shopify Bundles, Search &amp; Discovery or theme app extensions.</p>
+          <h3>Signs an app is hurting INP</h3>
+          <ul>
+            <li>Long tasks over 50 ms in the Chrome performance panel</li>
+            <li>Third-party scripts loading synchronously in the <code>&lt;head&gt;</code></li>
+            <li>Pop-ups or widgets that render before the main content</li>
+          </ul>
+          <h2>3. Reserve space to stop layout shift</h2>
+          <p>Set width and height attributes on every image, give announcement bars and review widgets a fixed minimum height, and load custom fonts with <code>font-display: swap</code> plus matching fallback metrics.</p>
+          <h2>Measure what real customers feel</h2>
+          <p>Lab tools like Lighthouse are useful, but Google ranks you on field data. Check the Web Performance dashboard in your Shopify admin and the Chrome UX Report every month, and treat any regression like a bug.</p>
+          <p>Want us to audit your store? Our free speed check covers your top templates and gives you a prioritised fix list. <a href="contact.html" class="fw-bold text-decoration-underline">Request yours here</a>.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="sticky-side">
+          <div class="sidebar-card"><h5>Recent articles</h5><ul class="list-unstyled"><li><a href="blog-post.html"><span>How a checkout-first redesign lifted conversion by 38%</span><span>↗</span></a></li><li><a href="blog-post.html"><span>Checkout extensibility: what changes for your Plus store</span><span>↗</span></a></li><li><a href="blog-post.html"><span>Mobile product pages: 9 patterns that sell</span><span>↗</span></a></li><li><a href="blog-post.html"><span>A practical guide to Core Web Vitals on Shopify</span><span>↗</span></a></li></ul></div>
+          <div class="sidebar-card"><h5>Categories</h5><ul class="list-unstyled"><li><a href="blog.html"><span>CRO</span><span>8</span></a></li><li><a href="blog.html"><span>Design</span><span>12</span></a></li><li><a href="blog.html"><span>Development</span><span>15</span></a></li><li><a href="blog.html"><span>Performance</span><span>6</span></a></li><li><a href="blog.html"><span>Shopify Plus</span><span>9</span></a></li></ul></div>
+          <div class="sidebar-card sidebar-cta"><h5>Free speed audit</h5><p>Find out what’s slowing your Shopify store down, and how much it’s costing you.</p><a href="contact.html" class="btn-lime">Get my audit ↗</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cb-blog-section" id="blog">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-1">
+      <div class="col-lg-8">
+        <div class="heading">
+          <div class="stray-badge">Keep reading</div>
+          <h2 class="stray-features-title">Related <span>articles</span></h2>
+          
+        </div>
+      </div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-4 col-md-6">
+        <article class="cb-card">
+          <div class="cb-thumb-wrap">
+            <img src="assets/img/blog-1.svg" alt="How a checkout-first redesign lifted conversion by 38%" class="cb-img">
+            <div class="cb-sheen"></div>
+            <div class="cb-tags-dock">
+              <span class="cb-tag-cat">CRO</span>
+              <span class="cb-tag-info">Nov 18, 2026</span>
+            </div>
+          </div>
+          <div class="cb-body">
+            <h3 class="cb-heading"><a href="blog-post.html" class="cb-link">How a checkout-first redesign lifted conversion by 38%</a></h3>
+            <a href="blog-post.html" class="cb-footer-action">
+              <span class="cb-read-text">Read Article</span>
+              <span class="cb-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <article class="cb-card">
+          <div class="cb-thumb-wrap">
+            <img src="assets/img/blog-2.svg" alt="Checkout extensibility: what changes for your Plus store" class="cb-img">
+            <div class="cb-sheen"></div>
+            <div class="cb-tags-dock">
+              <span class="cb-tag-cat">Shopify Plus</span>
+              <span class="cb-tag-info">Nov 04, 2026</span>
+            </div>
+          </div>
+          <div class="cb-body">
+            <h3 class="cb-heading"><a href="blog-post.html" class="cb-link">Checkout extensibility: what changes for your Plus store</a></h3>
+            <a href="blog-post.html" class="cb-footer-action">
+              <span class="cb-read-text">Read Article</span>
+              <span class="cb-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <article class="cb-card">
+          <div class="cb-thumb-wrap">
+            <img src="assets/img/blog-3.svg" alt="Mobile product pages: 9 patterns that sell" class="cb-img">
+            <div class="cb-sheen"></div>
+            <div class="cb-tags-dock">
+              <span class="cb-tag-cat">Design</span>
+              <span class="cb-tag-info">Oct 21, 2026</span>
+            </div>
+          </div>
+          <div class="cb-body">
+            <h3 class="cb-heading"><a href="blog-post.html" class="cb-link">Mobile product pages: 9 patterns that sell</a></h3>
+            <a href="blog-post.html" class="cb-footer-action">
+              <span class="cb-read-text">Read Article</span>
+              <span class="cb-arrow">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="text-center mt-5"><a href="blog.html" class="btn-dark-ink">View all articles ↗</a></div>
+  </div>
+</section>
+
+<div class="sf-cta-card-full">
+  <div class="sf-cta-card" style="background-image: url(assets/img/cta-bg.svg); background-size: cover;">
+    <div class="container">
+      <span class="sf-cta-badge">Ready to scale?</span>
+      <h2 class="sf-cta-heading">Let’s build a store <br><span>that sells.</span></h2>
+      <p class="sf-cta-desc">Book a free 30-minute discovery call. You’ll leave with a clear plan, even if we don’t work together.</p>
+      <a href="contact.html" class="sf-cta-btn">Book a free call <span>↗</span></a>
+    </div>
+  </div>
+</div>
+<footer class="sf-footer footer-section">
+  <div class="container">
+    <div class="row g-5 py-4">
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="brand-logo" aria-label="EmpireTech home">Empire<span>Tech</span></a>
+        <p class="sf-bio">EmpireTech is a Shopify design and development agency helping ambitious brands launch, migrate and grow on Shopify and Shopify Plus.</p>
+        <form class="sf-newsletter" id="subscribe-form" method="post">
+          <input type="email" name="Email_Address" placeholder="Your email for Shopify tips" required aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="sf-social-dock mt-4">
+          <a href="#" class="sf-social-link" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="sf-social-link" title="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="sf-social-link" title="X" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="sf-social-link" title="Dribbble" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h4 class="sf-section-title">Explore</h4>
+        <div class="row g-2 sf-nav-grid">
+          <div class="col-6">
+            <ul class="list-unstyled mb-0 sf-links-list">
+              <li><a href="about.html"><span class="arr">»</span> About Us</a></li>
+              <li><a href="work.html"><span class="arr">»</span> Our Work</a></li>
+              <li><a href="pricing.html"><span class="arr">»</span> Pricing</a></li>
+              <li><a href="blog.html"><span class="arr">»</span> Blog</a></li>
+              <li><a href="contact.html"><span class="arr">»</span> Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6">
+            <ul class="list-unstyled mb-0 sf-links-list">
+              <li><a href="services.html#design"><span class="arr">»</span> Shopify Store Design</a></li>
+              <li><a href="services.html#development"><span class="arr">»</span> Custom Theme Development</a></li>
+              <li><a href="services.html#plus"><span class="arr">»</span> Shopify Plus &amp; Headless</a></li>
+              <li><a href="services.html#migration"><span class="arr">»</span> Store Migration</a></li>
+              <li><a href="services.html#cro"><span class="arr">»</span> Conversion Rate Optimisation</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-12">
+        <h4 class="sf-section-title">Contact Us</h4>
+        <div class="sf-contacts-wrap">
+          <div class="sf-contact-row">
+            <div class="sf-icon-bubble"><i class="fa-solid fa-phone text-dark"></i></div>
+            <div class="sf-contact-text"><span class="sf-label">Phone:</span><a href="tel:+15550123456" class="sf-val">+1 (555) 012-3456</a></div>
+          </div>
+          <div class="sf-contact-row">
+            <div class="sf-icon-bubble"><i class="fa-solid fa-envelope text-dark"></i></div>
+            <div class="sf-contact-text"><span class="sf-label">Email:</span><a href="mailto:hello@empiretech.com" class="sf-val">hello@empiretech.com</a></div>
+          </div>
+          <div class="sf-contact-row">
+            <div class="sf-icon-bubble"><i class="fa-solid fa-location-dot text-dark"></i></div>
+            <div class="sf-contact-text"><span class="sf-val">Remote-first studio · Serving brands worldwide</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sf-bottom-bar mt-4 pt-4">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="sf-copy-notice mb-0">© <span class="js-year">2026</span> EmpireTech. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 d-flex align-items-center justify-content-center justify-content-md-end">
+          <div class="sf-bottom-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="scroll-percentage"><span id="scroll-percentage-value"></span></div>
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/jquery.fancybox.min.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/sweetalert.min.js"></script>
+<script src="assets/js/contact.js"></script>
+<script src="assets/js/empire.js"></script>
+</body>
+</html>

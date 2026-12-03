@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 480" width="512" height="480">
+<rect width="512" height="480" fill="#f1f3f5"/>
+<rect x="156" y="40" width="200" height="400" rx="30" fill="#0f1821"/>
+<rect x="170" y="60" width="172" height="360" rx="18" fill="#ffffff"/>
+<rect x="184" y="80" width="144" height="120" rx="12" fill="#d6fd70"/>
+<rect x="184" y="215" width="110" height="12" rx="6" fill="#0f1821"/>
+<rect x="184" y="237" width="70" height="12" rx="6" fill="#adb5bd"/>
+<rect x="184" y="265" width="68" height="68" rx="10" fill="#e9ecef"/><rect x="260" y="265" width="68" height="68" rx="10" fill="#e9ecef"/>
+<rect x="184" y="370" width="144" height="36" rx="18" fill="#0f1821"/>
+<text x="256" y="393" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="Space Grotesk, DM Sans, Arial, sans-serif">Add to cart</text>
+<circle cx="90" cy="120" r="44" fill="#fff"/><text x="90" y="129" text-anchor="middle" font-size="26" fill="#0f1821" font-family="Space Grotesk, DM Sans, Arial, sans-serif">?</text>
+<circle cx="420" cy="350" r="44" fill="#0f1821"/><text x="420" y="359" text-anchor="middle" font-size="26" fill="#d6fd70" font-family="Space Grotesk, DM Sans, Arial, sans-serif">✓</text>
+</svg>

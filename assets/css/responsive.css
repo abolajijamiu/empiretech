@@ -1,0 +1,454 @@
+@media (max-width: 1400px) {
+    .quote-left p {
+      font-size: 18px;
+      color: #fff;
+    }
+    .quote-heading {
+        font-size: 82px;
+    }
+    .quote-form-card {
+        padding: clamp(26px, 3.4vw, 38px); 
+    }
+    .faq-question-btn {
+       padding: 22px 22px;
+    }
+    .quote-section::before {
+        font: 700 clamp(116px, 16vw, 343px)/.8 "Space Grotesk", sans-serif;
+    }
+    .stray-badge, .stray-faq-badge {
+        font-size: 14px;
+     }
+     .tile-text {
+        font-size: 20px;
+    }
+    .team-role {
+        font-size: 14px;
+        margin-bottom: 3px;
+    }
+    .stray-features-title {
+      font-size: 52px;
+    }
+    .testimonial-text {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .testimonial-card {
+      width: 320px;
+      min-height: 440px;
+    }
+    .customStatsSection .cs-counter {
+      font-size: clamp(56px, 5.6vw, 86px);
+      letter-spacing: -0.05em;
+    }
+    .customStatsSection .cs-unit {
+      font-size: clamp(56px, 5.6vw, 86px);
+    }
+    .cs-stat-card svg {
+        width: 40px;
+        height: 40px;
+    }
+    .quote-form-card  {
+      width: 100%;
+    }
+}
+@media (max-width: 1200px) {
+  .hero-section-video .hvs-subtext { 
+    margin-bottom: 50px; 
+  }
+  .hero-section-video .hvs-subtext {
+     font-size: 14px;
+     margin-bottom: 20px;
+  }
+  .quote-section::before {
+    font: 700 clamp(116px, 21vw, 343px)/.8 "Space Grotesk", sans-serif;
+    bottom: -0.1vw;
+  }
+  .feature-title {
+     font-size: 20px;
+   }
+   .check-icon {
+     width: 18px;
+    height: 18px;
+   }
+   .team-name {
+     font-size: 26px;
+   }
+   .stray-team-section {
+     padding: 100px 0 100px;
+   }
+   .faq-title {
+     font-size: 18px;
+   }
+   .check-text {
+     font-size: 13px;
+   }
+   #blog .cb-tags-dock {
+      flex-wrap: wrap;
+  }
+  #blog .cb-tag-cat,#blog .cb-tag-info {
+    font-size: 12px;
+  }
+  #scroll-percentage {
+    height: 50px;
+    width: 50px;
+   }
+   .footer-section {
+     padding: 60px 0 15px;
+   }
+}
+@media (max-width: 991.98px) {
+  .quote-section {
+    background-repeat:no-repeat ;
+      background-size: cover;
+  }
+  .hero-section-video {
+     padding: 40px 0 95px;
+     padding-top: 140px;
+    }
+  .hero-section-three {
+    padding: 33px 0 60px;
+    padding-top: 130px;
+  }
+  #heroCategoryPromote .hcp-main-heading {
+     margin-bottom: 10px;
+  }
+  #heroCategoryPromote {
+     padding: 20px 0 70px;
+     padding-top: 130px;
+  }
+  header nav {
+    display: none;
+  }
+  .quote-section { 
+      min-height: auto;
+    }
+    .quote-heading,.quote-left p {
+      max-width: 100%;
+  }
+  .hero-section-three .hms-badge-wrap {
+    margin-bottom: 10px;
+  }
+  header {
+    border-bottom: 1px solid rgba(255,255,255,.2);
+    top: 10px;
+    height: 78px;
+  }
+      .quote-section {
+    padding-top: 128px;
+}
+      .quote-topline { margin-bottom: 48px; }  
+      .quote-copy { max-width: 600px; }
+
+      .faq-visual-stack { margin-top: 30px; padding-top: 0; }
+      .faq-contact-card { margin-left: 0; max-width: 100%; margin-bottom: 24px; }
+      .faq-image-frame { height: 360px; }
+      .hero-section-three .hms-newsletter-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px;
+
+      }
+      .hero-section-video .hvs-video-screen { height: 320px; }
+      .hero-section-video .hvs-pod-slab { display: none; }
+      .testimonial-text {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .testimonial-author {
+     font-size: 18px;
+   }
+}
+@media (max-width: 767.98px) {
+  .quote-topline {
+    font-size: 14px;
+  }
+  .testimonial-card {
+    width: 344px;
+    min-height: 450px;
+  }
+  .sf-cta-card {
+     padding: 60px 0;
+  }
+  .quote-heading, .quote-left p {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .sf-cta-heading {
+    letter-spacing: -0.04em;
+    line-height: 48px;
+    margin-bottom: 12px;
+    font-size: 45px;
+  } 
+  .quote-topline {
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .stray-features-title {
+    font-size: 42px;
+  }
+  .client-logo.marquee-scroller-wrap.marquee-left {
+     padding-top: 60px;
+  }
+  .hero-section-three .hms-dock-left { border-right: none; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .hero-section-three .hms-field-wrap { flex-direction: column; align-items: stretch; gap: 10px; padding: 12px; }
+  .hero-section-three .hms-vault-btn { width: 100%; justify-content: center; }
+}
+@media (max-width: 575.98px) {
+  .footer-section,.sf-cta-card,.quote-section,.hero-section-video,.hero-section-three,.hero-two {
+     margin: 10px;
+   }
+   .hero-two {
+     padding: 40px 0 60px;
+     padding-top: 120px;
+  }
+  a.btnn {
+     font-size: 14px !important;
+  }
+  .faq-visual-stack {
+    margin-top: 0;
+  }
+  .process-desc {
+    margin-bottom: 0;
+  }
+  .stray-features-title {
+    margin-bottom: 6px;
+  }
+      .quote-topline { font-size: 9px; }
+      .quote-brand { font-size: 23px; }
+      .quote-heading { font-size: clamp(43px, 13vw, 66px); }
+      .quote-copy { font-size: 14px; } 
+      .process-grid-wrapper { grid-template-columns: 1fr; }
+  .stray-process-section { padding: 60px 0 70px; }
+  .stray-features-section { padding: 60px 0 00px; }
+  .card-inner { flex-direction: column; gap: 16px; }
+  .icon-wrapper { flex: 0 0 70px; height: 70px; }
+  .icon-symbol i {
+    width: 70px;
+    height: 70px;
+  }
+  .process-checklist {
+     gap: 8px;
+  }
+  .heading {
+    padding-bottom: 40px;
+  }
+  .icon-symbol { font-size: 20px; }
+  .stray-team-section { padding: 60px 0 60px; } 
+  .stray-faq-section { padding: 60px 0 0px; }
+  .faq-answer-body { padding-left: 24px; }
+  .stray-pricing-section { padding: 65px 0 75px; }
+  .stray-price-card { padding: 30px 22px; }
+  .stray-reviews-section { padding: 65px 0 75px; }
+  .review-marquee-card { flex: 0 0 300px; width: 300px; padding: 22px 18px; }
+  .marquee-scroller-wrap::before, .marquee-scroller-wrap::after { width: 50px; }
+  #blog { padding: 65px 0 75px; }
+  #blog .cb-thumb-wrap { height: 200px; }
+  #blog .cb-tags-dock { flex-wrap: wrap; }
+  .customStatsSection { padding: 00px 0 60px; }
+  .customStatsSection .cs-stat-card { padding: 36px 20px; min-height: 230px; }
+  .footer-section { padding: 40px 0 30px; }
+  .footer-section .sf-cta-card { box-shadow: 8px 8px 0px rgba(201, 13, 18, 0.18); } 
+  #heroCategoryPromote {
+    padding: 130px 0 65px;
+    min-height: auto;
+  }
+  #heroCategoryPromote .hcp-topline { font-size: 9px; margin-bottom: 35px; }
+  #heroCategoryPromote .hcp-brand { font-size: 22px; }
+  #heroCategoryPromote .hcp-main-heading { font-size: 38px; }
+  #heroCategoryPromote .hcp-subtext { font-size: 14px; }
+  .hero-section-three {
+    padding: 130px 0 65px;
+    min-height: auto;
+  }
+  .hero-section-three .hms-topline { font-size: 9px; margin-bottom: 35px; }
+  .hero-section-three .hms-brand { font-size: 22px; }
+  .hero-section-three .hms-heading { font-size: 38px; }
+  .hero-section-three .hms-input-group {
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 12px;
+    gap: 10px;
+  }
+  #heroCategoryPromote .hcp-primary-btn {
+     font-size: 14px;
+     padding: 12px 33px;
+   }
+  .hero-section-three .hms-btn-submit { width: 100%; justify-content: center; } 
+  .hero-section-video .hvs-topline { font-size: 9px; margin-bottom: 35px; }
+  .hero-section-video .hvs-brand { font-size: 22px; }
+  .hero-section-video .hvs-heading { font-size: 40px; }
+  .hero-section-video .hvs-video-screen { height: 240px; }
+  #heroCategoryPromote .hcp-trust-pill {
+     font-size: 13px;
+   }
+   #heroCategoryPromote::before {
+     bottom: -9%;
+   }
+   .hs-responsive-embed-youtube iframe {
+     height: 300px;
+    }
+    .hero-section-video .hvs-btn-primary {
+     font-size: 13px;
+     padding: 13px 26px;
+   }
+} 
+@media (max-width: 480px) {
+  .testimonial-card {
+    border-radius: 24px;
+    padding: 25px 20px 22px;
+    width: 300px;
+    min-height: 402px;
+  }
+  .hero-section-three .hms-newsletter-card {
+     padding: 10px;
+  }
+  .footer-section .sf-bottom-bar {
+
+    margin-top: 30px !important;
+  }
+  .footer-section .sf-icon-bubble {
+    flex: 0 0 44px;
+    height: 44px;
+      width: 44px !important;
+  }
+  .sf-cta-heading {
+    letter-spacing: -0.04em;
+    line-height: 38px;
+    margin-bottom: 12px;
+    font-size: 36px;
+  }
+  .testimonial-text {
+    font-size: 16px;
+  }
+  .sf-cta-btn {
+     padding: 14px 30px;
+     font-size: 14px;
+   }
+   .toggle-label {
+     font-size: 12px;
+   }
+  .faq-answer-body p {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .footer-section .sf-social-link {
+    width: 45px;
+    height: 45px;
+  }
+  .sf-cta-heading br {
+    display: none;
+  }
+  .discount-pill {
+     font-size: 12px;
+   }
+   .billing-switch-btn {
+    width: 44px;
+    height: 20px;
+   }
+   .dynamic-val {
+     font-size: 56px;
+   }
+   .perk-check {
+    width: 16px;
+    height: 16px;
+    font-size: 9px;
+   }
+   .switch-ball {
+     width: 16px;
+    height: 15px;
+   }
+  .pricing-toggle-wrap {
+     gap: 6px;
+     padding: 6px 10px;
+   }
+  .stray-badge, .stray-faq-badge {
+    font-size: 12px;
+  }
+  .stray-features-title {
+    font-size: 34px;
+  }
+  .success-card {
+    width: 100%;
+  }
+  .quote-submit {
+    font-size: 13px;
+  }
+  .quote-form .form-control, .quote-form .form-select {
+    min-height: 45px;
+    padding: 13px 20px;
+    font-size: 13px;
+   }
+  .quote-left p {
+    margin-bottom: 30px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .testimonial-text {
+      font-size: 19px;
+      line-height: 1.55;
+      letter-spacing: -0.5px;
+      margin-bottom: 22px;
+  }
+  .testimonial-author {
+      font-size: 16px;
+  }
+  .quote-icon {
+      font-size: 60px;
+  }
+  .cs-stat-card svg {
+    width: 44px;
+    height: 44px;
+  }
+  .faq-contact-btn {
+     padding: 12px 20px;
+     font-size: 14px;
+   }
+   .hero-two::before,.quote-section:before,.hero-section-three:before,.hero-section-video:before {
+    display: none;
+   }
+}
+@media (max-width: 410px) {
+  .quote-topline a svg {
+    width: 120px;
+  }
+  .tier-perks li {
+    font-size: 14px;
+  }
+  #blog .cb-heading {
+     font-size: 24px;
+    line-height: 30px;
+   }
+  p {
+    font-size: 14px;
+    line-height: 24px;
+  }
+  .stray-features-title {
+    font-size: 30px;
+  }
+  .quote-form-eyebrow {
+    font-size: 12px;
+  }
+  .hero-two .hcp-main-heading {
+     font-size: 34px;
+  }
+  h2.quote-form-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  .hero-section-video .hvs-heading br {
+    display: none;
+  }
+  .hero-section-video .hvs-heading {
+    font-size: 34px;
+  }
+  .quote-section {
+    padding-top: 110px;
+  }
+  .hero-section-three .hms-heading {
+    font-size: 30px;
+  }
+}

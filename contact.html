@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | EmpireTech Shopify Agency</title>
+  <meta name="description" content="Get a free quote for your Shopify store design, development, migration or optimisation project.">
+  <meta property="og:title" content="Contact | EmpireTech Shopify Agency">
+  <meta property="og:description" content="Get a free quote for your Shopify store design, development, migration or optimisation project.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta name="theme-color" content="#0f1821">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/empire.css">
+</head>
+<body>
+<!-- preloader -->
+<div class="preloader"><div><div class="spinner spinner-3"></div></div></div>
+<header>
+  <div class="container">
+    <div class="quote-topline">
+      <a href="index.html" class="brand-logo" aria-label="EmpireTech home">Empire<span>Tech</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btnn">Let’s talk ↗</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="mobileMenu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-label="Mobile menu">
+  <div class="mobile-menu-top">
+    <a href="index.html" class="brand-logo" aria-label="EmpireTech home">Empire<span>Tech</span></a>
+    <button class="nav-toggle mobile-menu-close" type="button" aria-label="Close menu" style="display:inline-flex"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+  <a href="contact.html" class="btnn">Get a free quote ↗</a>
+</div>
+<section class="quote-section" id="quote" style="background-image: url(assets/img/hero-bg.svg); background-size: cover;">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-6 quote-left">
+        <div class="quote-kicker">Have a Shopify project in mind?</div>
+        <h1 class="quote-heading">Let’s build<br>something <em>that sells.</em></h1>
+        <p class="quote-copy">Tell us a little about your store and goals. We reply within one business day with next steps and, where possible, a ballpark estimate.</p>
+        <div class="success-card">
+          <div class="card-header">
+            <div class="icon-box"><i class="fa-solid fa-chart-line"></i></div>
+            <span class="header-tag">Client growth</span>
+          </div>
+          <div class="percentage" id="counter">0%</div>
+          <div class="sub-title">Avg. revenue lift in year one</div>
+          <div class="segmented-bar" id="progressBar"></div>
+          <div class="card-footer"><i class="fa-solid fa-users"></i><span>Based on 40+ client stores</span></div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="quote-form-card">
+          <div class="quote-form-eyebrow">Project enquiry</div>
+          <h2 class="quote-form-title">Get a free quote.</h2>
+          <form role="form" class="get-a-quote quote-form" id="contact-form" method="post">
+            <div class="row g-sm-3 g-2">
+              <div class="col-12"><input class="form-control" type="text" name="Complete_Name" placeholder="Full name" required aria-label="Full name"></div>
+              <div class="col-md-6"><input class="form-control" type="email" name="Email_Address" placeholder="Email address" required aria-label="Email address"></div>
+              <div class="col-md-6"><input class="form-control" type="tel" name="Phone_No" placeholder="Phone number" required aria-label="Phone number"></div>
+              <div class="col-12"><input class="form-control" type="text" name="store_url" placeholder="Current store URL (if any)" aria-label="Current store URL"></div>
+              <div class="col-12">
+                <select class="form-select" id="quoteService" name="service" required aria-label="Service">
+                  <option value="" selected disabled>What do you need help with?</option>
+                  <option value="Shopify Store Design">Shopify store design</option>
+                  <option value="Custom Theme Development">Custom theme development</option>
+                  <option value="Shopify Plus and Headless">Shopify Plus / headless</option>
+                  <option value="Store Migration">Migration to Shopify</option>
+                  <option value="Conversion Rate Optimisation">Conversion rate optimisation</option>
+                  <option value="Apps and Integrations">Apps &amp; integrations</option>
+                  <option value="Monthly care plan">Monthly care plan</option>
+                  <option value="Launch build">Launch package</option>
+                  <option value="Custom build">Custom package</option>
+                  <option value="Plus build">Plus package</option>
+                  <option value="Something else">Something else</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <select class="form-select" id="quoteBudget" name="budget" aria-label="Budget">
+                  <option value="" selected>Budget range (optional)</option>
+                  <option value="Under $5,000">Under $5,000</option>
+                  <option value="$5,000 – $15,000">$5,000 – $15,000</option>
+                  <option value="$15,000 – $30,000">$15,000 – $30,000</option>
+                  <option value="$30,000+">$30,000+</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </div>
+              <div class="col-12"><textarea class="form-control" id="quoteMessage" name="message" rows="4" placeholder="Tell us about your project, timeline and goals" aria-label="Message"></textarea></div>
+              <div class="col-12"><button class="quote-submit" type="submit">Send project enquiry <span>↗</span></button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-pad">
+  <div class="container">
+    <div class="row justify-content-center text-center"><div class="col-lg-8"><div class="heading">
+          <div class="stray-badge">Get in touch</div>
+          <h2 class="stray-features-title">Prefer to talk <span>directly?</span></h2>
+          
+        </div></div></div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6"><div class="contact-info-card"><span class="v-icon"><i class="fa-solid fa-envelope"></i></span><h4>Email us</h4><p>For new projects and general questions.</p><a href="mailto:hello@empiretech.com">hello@empiretech.com</a></div></div>
+      <div class="col-lg-4 col-md-6"><div class="contact-info-card"><span class="v-icon"><i class="fa-solid fa-phone"></i></span><h4>Call us</h4><p>Mon–Fri, 9am–6pm (your time zone, by appointment).</p><a href="tel:+15550123456">+1 (555) 012-3456</a></div></div>
+      <div class="col-lg-4 col-md-12"><div class="contact-info-card"><span class="v-icon"><i class="fa-solid fa-globe"></i></span><h4>Work with us anywhere</h4><p>Remote-first studio · Serving brands worldwide.</p><a href="about.html">Meet the team ↗</a></div></div>
+    </div>
+  </div>
+</section>
+<section class="stray-faq-section" id="faq">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-7">
+        <div class="heading">
+          <div class="stray-badge">FAQ</div>
+          <h2 class="stray-features-title">Got questions? <br>We’ve got <span>answers.</span></h2>
+        </div>
+        <div class="stray-accordion-wrap">
+          <div class="stray-faq-item active">
+            <button class="faq-question-btn" type="button">
+              <span class="faq-index">01</span>
+              <span class="faq-title">How long does a Shopify build take?</span>
+              <span class="faq-toggle-icon">＋</span>
+            </button>
+            <div class="faq-answer-body" style="display: block;"><p>Most custom stores launch in 6–10 weeks. Shopify Plus, headless and complex migrations usually take 10–16 weeks. You get a fixed timeline after discovery, before any build work starts.</p></div>
+          </div>
+          <div class="stray-faq-item">
+            <button class="faq-question-btn" type="button">
+              <span class="faq-index">02</span>
+              <span class="faq-title">Do you work with existing themes or only custom builds?</span>
+              <span class="faq-toggle-icon">＋</span>
+            </button>
+            <div class="faq-answer-body"><p>Both. We can refine and speed up a premium theme like Dawn, Prestige or Impulse, or build a fully custom Online Store 2.0 theme when your brand and catalogue need it.</p></div>
+          </div>
+          <div class="stray-faq-item">
+            <button class="faq-question-btn" type="button">
+              <span class="faq-index">03</span>
+              <span class="faq-title">Can you migrate my store without hurting SEO?</span>
+              <span class="faq-toggle-icon">＋</span>
+            </button>
+            <div class="faq-answer-body"><p>Yes. We map every URL to a 301 redirect, carry over meta data and structured data, and monitor rankings and crawl errors for 30 days after launch.</p></div>
+          </div>
+          <div class="stray-faq-item">
+            <button class="faq-question-btn" type="button">
+              <span class="faq-index">04</span>
+              <span class="faq-title">Will I be able to edit the store myself?</span>
+              <span class="faq-toggle-icon">＋</span>
+            </button>
+            <div class="faq-answer-body"><p>Absolutely. Everything we build uses sections, blocks and metafields, so your team can change content, collections and landing pages without a developer. We include a recorded training session.</p></div>
+          </div>
+          <div class="stray-faq-item">
+            <button class="faq-question-btn" type="button">
+              <span class="faq-index">05</span>
+              <span class="faq-title">What happens after launch?</span>
+              <span class="faq-toggle-icon">＋</span>
+            </button>
+            <div class="faq-answer-body"><p>Most clients move onto a monthly care plan that covers fixes, improvements, app updates and ongoing CRO. There are no long lock-ins: plans run month to month.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="faq-visual-stack">
+          <div class="faq-image-frame">
+            <img src="assets/img/faq-visual.svg" alt="Mobile Shopify product page" class="img-fluid">
+            <div class="frame-backdrop"></div>
+          </div>
+          <div class="faq-contact-card">
+            <div class="contact-detail">
+              <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></i>
+              <div class="contact-detail-line"><span class="detail-label">Phone:</span><a href="tel:+15550123456" class="detail-val">+1 (555) 012-3456</a></div>
+            </div>
+            <div class="contact-detail mb-0">
+              <i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></i>
+              <div class="contact-detail-line"><span class="detail-label">Email:</span><a href="mailto:hello@empiretech.com" class="detail-val">hello@empiretech.com</a></div>
+            </div>
+            <a href="contact.html" class="faq-contact-btn">Ask us anything <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="sf-footer footer-section">
+  <div class="container">
+    <div class="row g-5 py-4">
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="brand-logo" aria-label="EmpireTech home">Empire<span>Tech</span></a>
+        <p class="sf-bio">EmpireTech is a Shopify design and development agency helping ambitious brands launch, migrate and grow on Shopify and Shopify Plus.</p>
+        <form class="sf-newsletter" id="subscribe-form" method="post">
+          <input type="email" name="Email_Address" placeholder="Your email for Shopify tips" required aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="sf-social-dock mt-4">
+          <a href="#" class="sf-social-link" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="sf-social-link" title="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="sf-social-link" title="X" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="sf-social-link" title="Dribbble" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h4 class="sf-section-title">Explore</h4>
+        <div class="row g-2 sf-nav-grid">
+          <div class="col-6">
+            <ul class="list-unstyled mb-0 sf-links-list">
+              <li><a href="about.html"><span class="arr">»</span> About Us</a></li>
+              <li><a href="work.html"><span class="arr">»</span> Our Work</a></li>
+              <li><a href="pricing.html"><span class="arr">»</span> Pricing</a></li>
+              <li><a href="blog.html"><span class="arr">»</span> Blog</a></li>
+              <li><a href="contact.html"><span class="arr">»</span> Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6">
+            <ul class="list-unstyled mb-0 sf-links-list">
+              <li><a href="services.html#design"><span class="arr">»</span> Shopify Store Design</a></li>
+              <li><a href="services.html#development"><span class="arr">»</span> Custom Theme Development</a></li>
+              <li><a href="services.html#plus"><span class="arr">»</span> Shopify Plus &amp; Headless</a></li>
+              <li><a href="services.html#migration"><span class="arr">»</span> Store Migration</a></li>
+              <li><a href="services.html#cro"><span class="arr">»</span> Conversion Rate Optimisation</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-12">
+        <h4 class="sf-section-title">Contact Us</h4>
+        <div class="sf-contacts-wrap">
+          <div class="sf-contact-row">
+            <div class="sf-icon-bubble"><i class="fa-solid fa-phone text-dark"></i></div>
+            <div class="sf-contact-text"><span class="sf-label">Phone:</span><a href="tel:+15550123456" class="sf-val">+1 (555) 012-3456</a></div>
+          </div>
+          <div class="sf-contact-row">
+            <div class="sf-icon-bubble"><i class="fa-solid fa-envelope text-dark"></i></div>
+            <div class="sf-contact-text"><span class="sf-label">Email:</span><a href="mailto:hello@empiretech.com" class="sf-val">hello@empiretech.com</a></div>
+          </div>
+          <div class="sf-contact-row">
+            <div class="sf-icon-bubble"><i class="fa-solid fa-location-dot text-dark"></i></div>
+            <div class="sf-contact-text"><span class="sf-val">Remote-first studio · Serving brands worldwide</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sf-bottom-bar mt-4 pt-4">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="sf-copy-notice mb-0">© <span class="js-year">2026</span> EmpireTech. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 d-flex align-items-center justify-content-center justify-content-md-end">
+          <div class="sf-bottom-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="scroll-percentage"><span id="scroll-percentage-value"></span></div>
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/jquery.fancybox.min.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/sweetalert.min.js"></script>
+<script src="assets/js/contact.js"></script>
+<script src="assets/js/empire.js"></script>
+</body>
+</html>
