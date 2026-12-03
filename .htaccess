@@ -8,12 +8,25 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://deempiretech.com/$1 [L,R=301]
 
+# AI agents asking for Markdown get the Markdown version of the homepage
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^(index\.html)?$ /index.md [L,T=text/markdown]
+
 # Serve /about as /about.html
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(.+?)/?$ $1.html [L]
 
 ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  <FilesMatch "^index\.html$">
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Vary Accept
+  </FilesMatch>
+</IfModule>
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
 
 # Don't expose repo or docs files
 <FilesMatch "^(README\.md|\.git.*)$">
@@ -28,6 +41,7 @@ RedirectMatch 404 /\.git
   ExpiresActive On
   ExpiresByType text/css "access plus 1 month"
   ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
   ExpiresByType image/svg+xml "access plus 1 month"
   ExpiresByType image/png "access plus 1 month"
   ExpiresByType font/woff2 "access plus 1 year"
