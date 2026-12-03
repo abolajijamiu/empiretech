@@ -1,0 +1,23 @@
+# EmpireTech
+
+> EmpireTech (deempiretech.com) is a Shopify and Shopify Plus agency. We design, build, migrate and optimise high-converting Shopify stores for e-commerce brands worldwide. Contact: info@deempiretech.com · Instagram: @theempiretechnology
+
+EmpireTech works remotely with fashion, beauty, food & drink, home and lifestyle brands, from first-time founders to Shopify Plus merchants selling in multiple markets.
+
+## Services
+- [Shopify Store Design](https://deempiretech.com/services.html#design): brand-led UX/UI, mobile-first product pages, Figma design systems
+- [Custom Theme Development](https://deempiretech.com/services.html#development): Online Store 2.0 Liquid themes, sections, metafields
+- [Shopify Plus & Headless](https://deempiretech.com/services.html#plus): checkout extensibility, B2B, Markets, Hydrogen storefronts
+- [Store Migration](https://deempiretech.com/services.html#migration): from WooCommerce, Magento, BigCommerce, Wix or Squarespace with SEO-safe redirects
+- [Conversion Rate Optimisation](https://deempiretech.com/services.html#cro): analytics audits, A/B testing, Core Web Vitals
+- [Apps & Integrations](https://deempiretech.com/services.html#apps): custom apps, ERP/3PL, Klaviyo, Recharge, Shopify Functions
+
+## Key pages
+- [Home](https://deempiretech.com/): overview of the agency
+- [About](https://deempiretech.com/about.html): story, values and team
+- [Work](https://deempiretech.com/work.html): Shopify case studies
+- [Pricing](https://deempiretech.com/pricing.html): fixed-price store builds and monthly care plans
+- [Contact](https://deempiretech.com/contact.html): request a free quote
+
+## Optional
+- [Blog](https://deempiretech.com/blog.html): Shopify design, development, CRO and Plus guides
